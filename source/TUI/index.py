@@ -78,10 +78,10 @@ class Index(Screen):
         self.url = self.query_one(Input)
         self.tip = self.query_one(RichLog)
         self.xhs.print.func = self.tip
-        # self.tip.write(
-        #     Text(_("免责声明\n") + f"\n{'>' * 50}", style=MASTER),
-        #     scroll_end=True,
-        # )
+        self.tip.write(
+            Text(_("免责声明\n") + f"\n{'>' * 50}", style=MASTER),
+            scroll_end=True,
+        )
         self.xhs.manager.print_proxy_tip()
 
     @on(Button.Pressed, "#deal")
