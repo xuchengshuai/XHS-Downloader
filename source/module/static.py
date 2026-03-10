@@ -11,9 +11,15 @@ ROOT.mkdir(exist_ok=True)
 # }"
 PROJECT = "小红书资源下载器 V1.0"
 
-REPOSITORY = "https://github.com/JoeanAmier/XHS-Downloader"
-LICENCE = "GNU General Public License v3.0"
-RELEASES = "https://github.com/JoeanAmier/XHS-Downloader/releases/latest"
+# REPOSITORY = "https://github.com/JoeanAmier/XHS-Downloader"
+# LICENCE = "GNU General Public License v3.0"
+# RELEASES = "https://github.com/JoeanAmier/XHS-Downloader/releases/latest"
+
+# USERSCRIPT = "https://raw.githubusercontent.com/JoeanAmier/XHS-Downloader/master/static/XHS-Downloader.js"
+
+REPOSITORY = "REPOSITORY"
+LICENCE = "LICENCE"
+RELEASES = "RELEASES"
 
 USERSCRIPT = "https://raw.githubusercontent.com/JoeanAmier/XHS-Downloader/master/static/XHS-Downloader.js"
 

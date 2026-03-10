@@ -27,11 +27,11 @@ __all__ = ["Index"]
 class Index(Screen):
     BINDINGS = [
         Binding(key="Q", action="quit", description=_("退出程序")),
-        Binding(key="U", action="update", description=_("检查更新")),
+        # Binding(key="U", action="update", description=_("检查更新")),
         Binding(key="S", action="settings", description=_("程序设置")),
-        Binding(key="R", action="record", description=_("下载记录")),
+        # Binding(key="R", action="record", description=_("下载记录")),
         Binding(key="M", action="monitor", description=_("开启监听")),
-        Binding(key="A", action="about", description=_("关于项目")),
+        # Binding(key="A", action="about", description=_("关于项目")),
     ]
 
     def __init__(
