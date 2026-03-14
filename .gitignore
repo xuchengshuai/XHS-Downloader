@@ -4,5 +4,9 @@ __pycache__/
 /.ruff_cache/
 /.idea/
 /.run/
-/Volume/
+/Volume/*.db
+/Volume/Download/
+/Volume/Temp/
 !/.github/
+/xhs-downloader/
+使用教程.txt
